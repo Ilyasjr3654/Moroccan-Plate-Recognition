@@ -1,0 +1,361 @@
+{
+  "source": {
+    "titre": "Bulletin officiel n° 5878 bis du 30 septembre 2010, arrêté n° 2711-10, annexe 9, p. 1843",
+    "url": "https://www.sgg.gov.ma/BO/bo_fr/2010/bo_5878-bis_fr.pdf#page=131",
+    "note": "Libellés harmonisés pour affichage. Les codes historiques sont ceux dont la préfecture ou province est signalée supprimée dans cette annexe. Le code 89, cité par des listes secondaires, est absent de cette annexe et exclu du référentiel confirmé."
+  },
+  "codes": {
+    "1": {
+      "lieu": "Rabat",
+      "statut": "reference_2010"
+    },
+    "2": {
+      "lieu": "Salé",
+      "statut": "reference_2010"
+    },
+    "3": {
+      "lieu": "Salé Al Jadida",
+      "statut": "historique"
+    },
+    "4": {
+      "lieu": "Skhirat-Témara",
+      "statut": "reference_2010"
+    },
+    "5": {
+      "lieu": "Khémisset",
+      "statut": "reference_2010"
+    },
+    "6": {
+      "lieu": "Casablanca – Anfa",
+      "statut": "reference_2010"
+    },
+    "7": {
+      "lieu": "Casablanca – Aïn Sebaâ-Hay Mohammadi",
+      "statut": "reference_2010"
+    },
+    "8": {
+      "lieu": "Casablanca – Hay Hassani",
+      "statut": "reference_2010"
+    },
+    "9": {
+      "lieu": "Casablanca – Ben M’Sick",
+      "statut": "reference_2010"
+    },
+    "10": {
+      "lieu": "Casablanca – Moulay Rachid",
+      "statut": "reference_2010"
+    },
+    "11": {
+      "lieu": "Casablanca – Al Fida-Mers Sultan",
+      "statut": "reference_2010"
+    },
+    "12": {
+      "lieu": "Casablanca – Méchouar",
+      "statut": "historique"
+    },
+    "13": {
+      "lieu": "Casablanca – Sidi Bernoussi",
+      "statut": "reference_2010"
+    },
+    "14": {
+      "lieu": "Mohammedia",
+      "statut": "reference_2010"
+    },
+    "15": {
+      "lieu": "Fès",
+      "statut": "reference_2010"
+    },
+    "16": {
+      "lieu": "Fès-Médina",
+      "statut": "historique"
+    },
+    "17": {
+      "lieu": "Moulay Yacoub",
+      "statut": "reference_2010"
+    },
+    "18": {
+      "lieu": "Sefrou",
+      "statut": "reference_2010"
+    },
+    "19": {
+      "lieu": "Boulemane",
+      "statut": "reference_2010"
+    },
+    "20": {
+      "lieu": "Meknès",
+      "statut": "reference_2010"
+    },
+    "21": {
+      "lieu": "Meknès – Al Ismaïlia",
+      "statut": "historique"
+    },
+    "22": {
+      "lieu": "El Hajeb",
+      "statut": "reference_2010"
+    },
+    "23": {
+      "lieu": "Ifrane",
+      "statut": "reference_2010"
+    },
+    "24": {
+      "lieu": "Khénifra",
+      "statut": "reference_2010"
+    },
+    "25": {
+      "lieu": "Errachidia",
+      "statut": "reference_2010"
+    },
+    "26": {
+      "lieu": "Marrakech",
+      "statut": "reference_2010"
+    },
+    "27": {
+      "lieu": "Marrakech-Médina",
+      "statut": "historique"
+    },
+    "28": {
+      "lieu": "Marrakech – Sidi Youssef Ben Ali",
+      "statut": "historique"
+    },
+    "29": {
+      "lieu": "El Haouz",
+      "statut": "reference_2010"
+    },
+    "30": {
+      "lieu": "Chichaoua",
+      "statut": "reference_2010"
+    },
+    "31": {
+      "lieu": "El Kelâa des Sraghna",
+      "statut": "reference_2010"
+    },
+    "32": {
+      "lieu": "Essaouira",
+      "statut": "reference_2010"
+    },
+    "33": {
+      "lieu": "Agadir Ida-Outanane",
+      "statut": "reference_2010"
+    },
+    "34": {
+      "lieu": "Inezgane-Aït Melloul",
+      "statut": "reference_2010"
+    },
+    "35": {
+      "lieu": "Chtouka-Aït Baha",
+      "statut": "reference_2010"
+    },
+    "36": {
+      "lieu": "Taroudant",
+      "statut": "reference_2010"
+    },
+    "37": {
+      "lieu": "Tiznit",
+      "statut": "reference_2010"
+    },
+    "38": {
+      "lieu": "Ouarzazate",
+      "statut": "reference_2010"
+    },
+    "39": {
+      "lieu": "Zagora",
+      "statut": "reference_2010"
+    },
+    "40": {
+      "lieu": "Tanger-Assilah",
+      "statut": "reference_2010"
+    },
+    "41": {
+      "lieu": "Fahs-Anjra",
+      "statut": "reference_2010"
+    },
+    "42": {
+      "lieu": "Larache",
+      "statut": "reference_2010"
+    },
+    "43": {
+      "lieu": "Chefchaouen",
+      "statut": "reference_2010"
+    },
+    "44": {
+      "lieu": "Tétouan",
+      "statut": "reference_2010"
+    },
+    "45": {
+      "lieu": "Al Hoceïma",
+      "statut": "reference_2010"
+    },
+    "46": {
+      "lieu": "Taza",
+      "statut": "reference_2010"
+    },
+    "47": {
+      "lieu": "Taounate",
+      "statut": "reference_2010"
+    },
+    "48": {
+      "lieu": "Oujda-Angad",
+      "statut": "reference_2010"
+    },
+    "49": {
+      "lieu": "Berkane",
+      "statut": "reference_2010"
+    },
+    "50": {
+      "lieu": "Nador",
+      "statut": "reference_2010"
+    },
+    "51": {
+      "lieu": "Taourirt",
+      "statut": "reference_2010"
+    },
+    "52": {
+      "lieu": "Jerada",
+      "statut": "reference_2010"
+    },
+    "53": {
+      "lieu": "Figuig",
+      "statut": "reference_2010"
+    },
+    "54": {
+      "lieu": "Safi",
+      "statut": "reference_2010"
+    },
+    "55": {
+      "lieu": "El Jadida",
+      "statut": "reference_2010"
+    },
+    "56": {
+      "lieu": "Settat",
+      "statut": "reference_2010"
+    },
+    "57": {
+      "lieu": "Khouribga",
+      "statut": "reference_2010"
+    },
+    "58": {
+      "lieu": "Benslimane",
+      "statut": "reference_2010"
+    },
+    "59": {
+      "lieu": "Kénitra",
+      "statut": "reference_2010"
+    },
+    "60": {
+      "lieu": "Sidi Kacem",
+      "statut": "reference_2010"
+    },
+    "61": {
+      "lieu": "Béni Mellal",
+      "statut": "reference_2010"
+    },
+    "62": {
+      "lieu": "Azilal",
+      "statut": "reference_2010"
+    },
+    "63": {
+      "lieu": "Es-Semara",
+      "statut": "reference_2010"
+    },
+    "64": {
+      "lieu": "Guelmim",
+      "statut": "reference_2010"
+    },
+    "65": {
+      "lieu": "Tan-Tan",
+      "statut": "reference_2010"
+    },
+    "66": {
+      "lieu": "Tata",
+      "statut": "reference_2010"
+    },
+    "67": {
+      "lieu": "Assa-Zag",
+      "statut": "reference_2010"
+    },
+    "68": {
+      "lieu": "Laâyoune",
+      "statut": "reference_2010"
+    },
+    "69": {
+      "lieu": "Boujdour",
+      "statut": "reference_2010"
+    },
+    "70": {
+      "lieu": "Oued Ed-Dahab",
+      "statut": "reference_2010"
+    },
+    "71": {
+      "lieu": "Aousserd",
+      "statut": "reference_2010"
+    },
+    "72": {
+      "lieu": "Casablanca – Aïn Chock",
+      "statut": "reference_2010"
+    },
+    "73": {
+      "lieu": "Nouaceur",
+      "statut": "reference_2010"
+    },
+    "74": {
+      "lieu": "Médiouna",
+      "statut": "reference_2010"
+    },
+    "75": {
+      "lieu": "M’diq-Fnideq",
+      "statut": "reference_2010"
+    },
+    "76": {
+      "lieu": "Driouch",
+      "statut": "reference_2010"
+    },
+    "77": {
+      "lieu": "Guercif",
+      "statut": "reference_2010"
+    },
+    "78": {
+      "lieu": "Ouezzane",
+      "statut": "reference_2010"
+    },
+    "79": {
+      "lieu": "Sidi Slimane",
+      "statut": "reference_2010"
+    },
+    "80": {
+      "lieu": "Midelt",
+      "statut": "reference_2010"
+    },
+    "81": {
+      "lieu": "Berrechid",
+      "statut": "reference_2010"
+    },
+    "82": {
+      "lieu": "Sidi Bennour",
+      "statut": "reference_2010"
+    },
+    "83": {
+      "lieu": "Rehamna",
+      "statut": "reference_2010"
+    },
+    "84": {
+      "lieu": "Fquih Ben Salah",
+      "statut": "reference_2010"
+    },
+    "85": {
+      "lieu": "Youssoufia",
+      "statut": "reference_2010"
+    },
+    "86": {
+      "lieu": "Tinghir",
+      "statut": "reference_2010"
+    },
+    "87": {
+      "lieu": "Sidi Ifni",
+      "statut": "reference_2010"
+    },
+    "88": {
+      "lieu": "Tarfaya",
+      "statut": "reference_2010"
+    }
+  }
+}

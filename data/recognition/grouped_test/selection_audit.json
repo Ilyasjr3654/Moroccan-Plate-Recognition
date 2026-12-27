@@ -1,0 +1,19 @@
+{
+  "sampling_seed": 20261222,
+  "selection": "five random distinct source groups per annotated plate-height quintile; largest valid one-box image per group",
+  "test_image_count": 166,
+  "test_source_group_count": 154,
+  "excluded_ocr_train_validation_groups": 3,
+  "eligible_source_groups": 151,
+  "selected_source_groups": 25,
+  "verified_visual_readings": 20,
+  "unreadable_visual_readings": 5,
+  "overlap_selected_with_existing_ocr_train_test_queue": 0,
+  "size_bin_counts": {
+    "0": 5,
+    "1": 5,
+    "2": 5,
+    "3": 5,
+    "4": 5
+  }
+}
