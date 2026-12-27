@@ -15,10 +15,14 @@ data/recognition/*
 !data/recognition/grouped_test/
 models/*
 !models/.gitkeep
+!models/*.pt
+!models/easyocr/
+!models/paddleocr/
 results/*
 !results/.gitkeep
 runs/
 *.pt
+!models/*.pt
 *.onnx
 *.cache
 *.tmp.pdf
