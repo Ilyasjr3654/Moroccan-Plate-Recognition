@@ -122,6 +122,55 @@ def engine_name(variant: str) -> str:
     return "EasyOCR"
 
 
+def render_pipeline_summary(source_name: str, source_shape, plates, readings) -> None:
+    """Show the existing inference stages as a compact, live pipeline diagram."""
+    height, width = source_shape[:2]
+    if plates:
+        detection_detail = " · ".join(
+            f"Plaque {index:02d} · confiance {plate.confidence:.1%}"
+            for index, plate in enumerate(plates, 1)
+        )
+        crop_detail = " · ".join(
+            f"Plaque {index:02d} · {plate.crop.shape[1]} × {plate.crop.shape[0]} px"
+            for index, plate in enumerate(plates, 1)
+        )
+        ocr_detail = " · ".join(
+            f"{engine_name(result.variant)} · {result.confidence:.1%}"
+            for result in readings
+        )
+        final_markup = "<br>".join(
+            f"<span class='pipeline-index'>Plaque {index:02d}</span> "
+            f"{plate_number_markup(result.formatted_text)}"
+            for index, result in enumerate(readings, 1)
+        )
+    else:
+        detection_detail = "Aucune plaque détectée"
+        crop_detail = "Étape ignorée"
+        ocr_detail = "Étape ignorée"
+        final_markup = "Lecture indisponible"
+
+    st.markdown(
+        "<div class='pipeline-card'><div class='mini-label'>PIPELINE DE TRAITEMENT</div>"
+        "<div class='pipeline-flow'>"
+        f"<div class='pipeline-step pipeline-input'><strong>Image du véhicule</strong>"
+        f"<small>{html.escape(source_name)} · {width} × {height} px</small></div>"
+        "<div class='pipeline-arrow' aria-hidden='true'>↓</div>"
+        f"<div class='pipeline-step pipeline-detect'><strong>YOLO — Détection</strong>"
+        f"<small>{html.escape(detection_detail)}</small></div>"
+        "<div class='pipeline-arrow' aria-hidden='true'>↓</div>"
+        f"<div class='pipeline-step pipeline-crop'><strong>Crop — Extraction de la plaque</strong>"
+        f"<small>{html.escape(crop_detail)}</small></div>"
+        "<div class='pipeline-arrow' aria-hidden='true'>↓</div>"
+        f"<div class='pipeline-step pipeline-ocr'><strong>OCR — Lecture des caractères</strong>"
+        f"<small>{html.escape(ocr_detail)}</small></div>"
+        "<div class='pipeline-arrow' aria-hidden='true'>↓</div>"
+        f"<div class='pipeline-step pipeline-final'><strong>Numéro reconnu</strong>"
+        f"<div class='pipeline-reading'>{final_markup}</div></div>"
+        "</div></div>",
+        unsafe_allow_html=True,
+    )
+
+
 @st.cache_data(show_spinner=False)
 def get_territorial_reference() -> dict[str, TerritorialEntry]:
     return load_territorial_reference(DEFAULT_REFERENCE_PATH)
@@ -286,6 +335,22 @@ html, body, [class*="css"], button, input { font-family:'Inter',ui-sans-serif,sy
 .territory-card strong { color:#e7edf7; font-size:.96rem; }
 .territory-label { color:#91a0b7; font-size:.63rem; letter-spacing:.1em; font-weight:700; }
 .territory-place { grid-column:1/-1; border-top:1px solid #2c3d56; padding-top:.7rem; }
+.pipeline-card { background:var(--card); border:1px solid var(--line); border-radius:16px;
+                padding:.85rem; margin:.45rem 0 1rem; }
+.pipeline-flow { display:grid; justify-items:center; gap:.12rem; }
+.pipeline-step { width:min(100%, 320px); display:grid; gap:.15rem; text-align:center;
+                 padding:.55rem .75rem; border:1px solid transparent; border-radius:10px; }
+.pipeline-step strong { font-size:.84rem; font-weight:600; }
+.pipeline-step small { color:var(--muted); font-size:.7rem; line-height:1.35; overflow-wrap:anywhere; }
+.pipeline-input { background:#151e2e; border-color:#27374e; }
+.pipeline-detect { background:#172b49; border-color:#29466f; }
+.pipeline-crop { background:#342d19; border-color:#574621; }
+.pipeline-ocr { background:#143729; border-color:#205b3b; }
+.pipeline-arrow { color:#4ade80; font-size:1rem; line-height:1rem; }
+.pipeline-final { background:#f1f5f9; border-color:#bec9d5; color:#151a21; }
+.pipeline-final small { color:#475569; }
+.pipeline-reading { display:grid; gap:.2rem; font-weight:700; font-size:.95rem; }
+.pipeline-index { margin-right:.2rem; font-size:.68rem; font-weight:600; color:#64748b; }
 .drop-note { color:var(--muted); font-size:.8rem; margin-top:-.4rem; }
 div[data-testid="stFileUploader"] { border:1px dashed #38516f; border-radius:14px; background:#0e1929; padding:.55rem; }
 div[data-testid="stFileUploader"] section { border:0; }
@@ -420,6 +485,8 @@ if source is not None:
     with right_col:
         st.markdown("<div class='section-kicker'>RÉSULTATS</div>", unsafe_allow_html=True)
         if analysis:
+            render_pipeline_summary(source_name, source.shape,
+                                    analysis["plates"], analysis["results"])
             if not analysis["plates"]:
                 st.warning("Aucune plaque détectée. Essayez une image plus nette ou ajustez le seuil dans les paramètres avancés.")
             else:
