@@ -89,14 +89,14 @@ Streamlit ouvre normalement l'application dans le navigateur. Laisse la fenêtre
 
 ## 6. PaddleOCR (facultatif)
 
-Commence par lancer l'application avec `requirements-mac.txt`. Elle utilise EasyOCR si PaddleOCR n'est pas installé. Sur un Mac Apple Silicon avec Python 3.12, PaddlePaddle publie une roue macOS ARM64. Tu peux essayer d'ajouter le moteur avec :
+Avec `requirements-mac.txt`, l'application combine le modèle YOLO de caractères avec EasyOCR comme secours, même si PaddleOCR n'est pas installé. Sur un Mac Apple Silicon avec Python 3.12, PaddlePaddle publie une roue macOS ARM64. Tu peux essayer d'ajouter PaddleOCR au moteur hybride avec :
 
 ```bash
 python -m pip install paddlepaddle==3.3.1 paddleocr==3.8.0
 python -m pip check
 ```
 
-Sur un Mac Intel, l'installation de PaddlePaddle peut ne pas avoir de roue compatible. Dans ce cas, garde l'installation de base et utilise EasyOCR. N'installe pas PaddleOCR la veille de la présentation sans relancer une image d'essai, car le moteur choisi et le temps de chargement peuvent changer.
+Sur un Mac Intel, PaddlePaddle peut ne pas fournir de roue compatible. Le modèle YOLO de caractères et EasyOCR restent disponibles dans l'installation de base. N'installe pas PaddleOCR la veille de la présentation sans relancer une image d'essai, car le moteur choisi et le temps de chargement peuvent changer.
 
 ## 7. Essai avant la soutenance
 

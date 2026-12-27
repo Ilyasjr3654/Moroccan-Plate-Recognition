@@ -337,8 +337,10 @@ st.markdown("""
 available_backends = ["easyocr"]
 if find_spec("paddleocr") is not None:
     available_backends.append("paddle")
-    if CHAR_MODEL_PATH.is_file():
-        available_backends.append("hybrid")
+if CHAR_MODEL_PATH.is_file():
+    # The character detector can run without PaddleOCR. On macOS Intel this
+    # keeps the trained YOLO character reader active, with EasyOCR as fallback.
+    available_backends.append("hybrid")
 threshold = .25
 ocr_backend = available_backends[-1]
 
